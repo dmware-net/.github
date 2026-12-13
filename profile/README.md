@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./dmware-lockup-dark.png">
-    <img src="./dmware-lockup-light.png" alt="dmware" width="300">
+    <img src="./dmware-lockup-light.png" alt="DMWare" width="300">
   </picture>
 </p>
 

@@ -28,3 +28,18 @@ Focused, native desktop apps — fast to start, light on memory, private by defa
 ### Operating-system research
 
 We work on desktop operating systems below the app layer: a Redox OS derivative with transactional, rollback-safe generations, and Haiku OS as a modern desktop on new hardware and virtualization. Source is being prepared for publication.
+
+## Contributors
+
+<!-- contributors:start -->
+
+<p align="left">
+<a href="https://github.com/WTFitsmemyself"><img src="https://github.com/WTFitsmemyself.png?size=96" width="48" height="48" alt="WTFitsmemyself" title="WTFitsmemyself"></a>
+<a href="https://github.com/westurner"><img src="https://github.com/westurner.png?size=96" width="48" height="48" alt="westurner" title="westurner"></a>
+<a href="https://github.com/jay23606"><img src="https://github.com/jay23606.png?size=96" width="48" height="48" alt="jay23606" title="jay23606"></a>
+<a href="https://github.com/BerkeleyTrue"><img src="https://github.com/BerkeleyTrue.png?size=96" width="48" height="48" alt="BerkeleyTrue" title="BerkeleyTrue"></a>
+</p>
+
+Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/search?q=org%3Admware-net+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues) or say hello in [Discussions](https://github.com/orgs/dmware-net/discussions).
+
+<!-- contributors:end -->

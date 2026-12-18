@@ -1,0 +1,10 @@
+{
+  "org": "dmware-net",
+  "owners": ["dipankar"],
+  "exclude": ["claude"],
+  "exclude_repos": [],
+  "since": {},
+  "board_url": "https://github.com/search?q=org%3Admware-net+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues",
+  "discussions_url": "https://github.com/orgs/dmware-net/discussions",
+  "max": 100
+}
